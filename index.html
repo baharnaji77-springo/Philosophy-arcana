@@ -259,16 +259,17 @@ button:hover {
     overflow: hidden !important;
 }
 
-#card .face.front #art-image {
-    display: block !important;
-    position: absolute !important;
-    
+
 #card .face.front {
     position: absolute !important;
     inset: 0 !important;
     overflow: hidden !important;
 }
-inset: 0 !important;
+
+#card .face.front #art-image {
+    display: block !important;
+    position: absolute !important;
+    inset: 0 !important;
     width: 100% !important;
     height: 100% !important;
     object-fit: cover !important;
@@ -473,11 +474,7 @@ if (chosen.image) {
   }, 180);
 }
 
-document.getElementById("scene").addEventListener("click", () => {
-  if (!document.getElementById("card").classList.contains("flipped")) {
-    drawCard();
-  }
-});
+document.getElementById("card").addEventListener("click", drawCard);
 
 document.getElementById("scene").addEventListener("keydown", event => {
   if (event.key === "Enter" || event.key === " ") {
