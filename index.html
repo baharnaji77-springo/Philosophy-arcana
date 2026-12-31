@@ -283,7 +283,20 @@ button:hover {
 #card .face.front .art-caption {
     display: none !important;
 }
-  </style>
+ .face.back {
+    padding: 0 !important;
+    overflow: hidden !important;
+}
+
+.face.back img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+}
+</style>
 </head>
 
 <body>
@@ -300,13 +313,12 @@ button:hover {
      tabindex="0" aria-label="Reveal your tarot card">
   <div class="card" id="card">
 
-    <div class="face back">
-      <div class="moon">☾</div>
-      <div class="stars">✦ ✧ ✦</div>
-      <div class="back-label">THE COMFORT<br>ARCANA</div>
-      <div class="stars">✧ ✦ ✧</div>
-    </div>
-
+<div class="face back">
+    <img
+        src="images/images/card-back.png"
+        alt="The Comfort Arcana"
+    >
+</div>
     <div class="face front">
       <div class="number" id="number">XVII</div>
 <div class="art">
